@@ -1,0 +1,21 @@
+[tools]
+biome = "latest"
+prek = "latest"
+
+# --- Setup ---
+[tasks.hooks_install]
+description = "Install prek git hooks"
+run = "prek install --install-hooks"
+
+[tasks.bootstrap]
+description = "Install tools and git hooks"
+depends = ["hooks_install"]
+
+# --- Lint ---
+[tasks.lint]
+description = "Check formatting and lint (Biome)"
+run = "biome ci ."
+
+[tasks.fix]
+description = "Apply formatting and safe lint fixes (Biome)"
+run = "biome check --write ."

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why searching for cat food is a technical challenge? | zmudzinski.me</title>
+        <meta name="description" content="I write Python code and do nerdy things.">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="zmudzinski.me">
+        <meta name="twitter:description" content="I write Python code and do nerdy things.">
+        <meta name="twitter:image" content="https://zmudzinski.me/theme/cards/site_card.png">
+        <meta name="twitter:image:alt" content="zmudzinski.me social preview image">
+        <link rel="alternate" type="application/atom+xml" title="zmudzinski.me" href="https://zmudzinski.me/feed.xml">
+        <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+        <link rel="stylesheet" href="https://zmudzinski.me/theme/css/code.css" />
+        <link rel="stylesheet" href="https://zmudzinski.me/theme/css/page.css" />
+        <link rel="icon" href="/favicon.ico">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+        <link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="manifest" href="/site.webmanifest">
+    </head>
+    <body class="bg-neutral-50 text-neutral-800 dark:bg-neutral-950 dark:text-neutral-100 font-mono">
+        <main role="main">
+            <div class="container max-w-4xl mx-auto px-4 sm:px-6 md:px-8">
+<h1 class="text-4xl mt-20"><a href="https://zmudzinski.me">zmudzinski.me</a></h1>
+<h2 class="text-sm text-neutral-600 dark:text-neutral-500">I write Python code and do nerdy things.</h2>
+
+<ul class="mt-5 flex space-x-4">
+    <li><a class="underline" href="https://zmudzinski.me">Posts</a></li>
+    <li><a class="underline" href="https://zmudzinski.me/about">About</a></li>
+    <li><a class="underline" href="https://zmudzinski.me/projects">Projects</a></li>
+    <li><a class="underline" href="https://zmudzinski.me/family">Family</a></li>
+</ul><article class="prose prose-neutral dark:prose-invert font-mono max-w-4xl mt-20">
+    <h1>Why searching for cat food is a technical challenge?</h1>
+    <h2 class="text-sm text-neutral-600 dark:text-neutral-500 -mt-6 mb-4">
+        Created on: 2026.11.13.
+    </h2>
+    <div class="not-prose space-y-3 mb-10">
+        <section class="border border-neutral-300 dark:border-neutral-800 rounded p-3 bg-neutral-100/70 dark:bg-neutral-900/30 text-sm text-neutral-700 dark:text-neutral-400 leading-relaxed" aria-labelledby="ai-notice-title">
+            <h2 id="ai-notice-title" class="flex items-center gap-2 text-sm font-semibold text-neutral-800 dark:text-neutral-200">
+                <svg class="h-4 w-4 text-neutral-600 dark:text-neutral-500" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6L12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                    <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                    <path d="M5 14l.6 1.6L7 16l-1.4.4L5 18l-.6-1.6L3 16l1.4-.4L5 14z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                </svg>
+                AI Notice
+            </h2>
+            <p class="mt-2">AI was not used to write this article. This is entirely on me.</p>
+            <p>However, I did use AI to fix typos and incorrect grammar because I suck at that.</p>
+            <p class="mt-3">
+                <span class="inline-block mr-4"><span class="text-neutral-600 dark:text-neutral-500">Model:</span> gemma-4-26B-A4B-it-oQ8e-mtp</span>
+                <span class="inline-block"><span class="text-neutral-600 dark:text-neutral-500">Tool:</span> pi</span>
+            </p>
+        </section>
+        <section class="border border-neutral-300 dark:border-neutral-800 rounded p-3 bg-neutral-100/70 dark:bg-neutral-900/30 text-sm text-neutral-700 dark:text-neutral-400 leading-relaxed" aria-labelledby="notice-title">
+            <h2 id="notice-title" class="flex items-center gap-2 text-sm font-semibold text-neutral-800 dark:text-neutral-200">
+                <svg class="h-4 w-4 text-neutral-600 dark:text-neutral-500" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M12 11v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                    <circle cx="12" cy="7.75" r="1" fill="currentColor" />
+                </svg>
+                Notice
+            </h2>
+            <p class="mt-2">My conversation with the agent was in Polish, so that's what you can sometimes see in responses/queries text.</p>
+        </section>
+    </div>
+    <p>It doesn't happen often that someone in your household actually asks you to use some fancy tool you built in your nerdy hut to help them. I've been working on my <code>pi</code> agent configuration for a while now, but mostly for things that I find useful - searching for nerdy quotes and tech questions. This time was different.</p>
+<div class="chat"><img alt="Anna" class="chat__avatar" src="https://zmudzinski.me/images/family/people/anna.jpeg" /><div class="chat__body">
+<p>Can you use your fancy AI to check cat food prices for me?</p>
+</div>
+</div>
+<p>That, my dear Reader, opened the Pandora's Box.</p>
+<h2>What did not work?</h2>
+<p>I asked the same question to <code>claude</code> and orion<sup class="citation"><a href="#citation-1">[1]</a></sup> (my <code>pi</code> implementation).</p>
+<div class="chat"><img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /><div class="chat__body">
+<p>Find me the cheapest (per kg) price for <em>"Granata Pet Delicatessen Pheasant-Rabbit"</em> for a cat. Provide me with a summary of your findings with links.</p>
+</div>
+</div>
+<p>The answers&hellip; weren't perfect. Shortened to the place and price:</p>
+<div class="chat"><img alt="Anonymous" class="chat__avatar" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2050%2050%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2250%22%20height%3D%2250%22%20fill%3D%22%23e5e5e5%22/%3E%3Cg%20fill%3D%22hsl%2881%2055%25%2045%25%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3C/g%3E%3C/svg%3E" /><div class="chat__body">
+<p><strong>Orion</strong>: BigCATs is 29,98 zł/kg.</p>
+</div>
+</div>
+<div class="chat"><img alt="Anonymous" class="chat__avatar" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2050%2050%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2250%22%20height%3D%2250%22%20fill%3D%22%23e5e5e5%22/%3E%3Cg%20fill%3D%22hsl%28250%2055%25%2045%25%29%22%3E%3Crect%20x%3D%2220%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3C/g%3E%3C/svg%3E" /><div class="chat__body">
+<p><strong>Claude</strong>: Groomershop is 21,86 zł/kg.</p>
+</div>
+</div>
+<p><code>claude</code> was right. This was the lowest price I was able to find manually. So what did go wrong with my implementation? I don't want to pay that much!</p>
+<h2>Why a simple search doesn't work?</h2>
+<p>I already had a <code>web_search</code> tool that I configured to work with searxng<sup class="citation"><a href="#citation-2">[2]</a></sup> (great tool, horrible name that I always forget). It's a meta-search engine hosted in a <code>podman</code> container that I use for agentic and personal search. It allowed me to bypass rate limiting and providers blocking agentic access.</p>
+<div class="codehilite"><pre><span></span><code> web_search
+   query: Granata Pet Delicatessen Bażant-Królik dla kota cena puszka
+ Web search results for &quot;Granata Pet Delicatessen Bażant-Królik dla kota cena puszka&quot;:
+
+ 1. GranataPet DeliCatessen Pheasant &amp; Coney - bezzbożowa mokra ...
+    https://groomershop.pl ...
+
+ 2. GranataPet - Karmy mokre DeliCatessen | Kocie Figle
+    https://kociefigle.pl ...
+
+ 3. Zestaw GranataPet DeliCatessen, 12 x 400 g w sklepie bitiba.pl
+    https://www.bitiba.pl ...
+
+ 4. GranataPet DeliCatessen, 6 x 200 g Zamów teraz - zooplus
+    https://www.zooplus.pl ...
+
+ 5. GranataPet mokra karma dla kotów - Sklep Kocimiętka
+    https://www.kocimietka.pl ...
+</code></pre></div>
+
+<p>Strange? As you can see - <em>"Groomershop"</em> is in the responses gathered by <code>web_search</code>. Then why didn't we get the better price?</p>
+<p>After I investigated the prompt details in both <code>pi</code> and <code>claude</code> it became obvious. A simple search is just that - it goes to that website checks the prices and presents (happily) the results, very proud of oneself. What <code>claude</code> did is quite different:</p>
+<ol>
+<li>Gathered the links from search (multiple different queries) - <em>I only had one</em>.</li>
+<li>Went into the websites - <em>same for my configuration</em>.</li>
+<li>Clicked through the variants present on  the pages - <em>HA! This is it!</em>.</li>
+</ol>
+<p>The agent powered by <code>claude</code> got more results, because it was given tools, that could check multiple variants, from the same link.</p>
+<p>Ok, let's try that!</p>
+<h2>This is the internet, browse it!</h2>
+<p>To make it happen I rebuilt my web related extensions<sup class="citation"><a href="#citation-3">[3]</a></sup>:</p>
+<ul>
+<li><code>browser</code> - drives a headless chromium over CDP,</li>
+<li><code>web_fetch</code> - uses <code>curl</code> to download a page,</li>
+<li><code>web_search</code> - queries SearXNG to get search results (already had that).</li>
+</ul>
+<p>Where the magic happens is the <code>browser</code> extension. I provided it with multiple new tools (clicks, selections, variants). </p>
+<div class="chat"><img alt="Zuzanna" class="chat__avatar" src="https://zmudzinski.me/images/family/people/zuzanna.jpeg" /><div class="chat__body">
+<p>But how does the <code>pi</code> agent have access to a browser?</p>
+</div>
+</div>
+<div class="chat"><img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /><div class="chat__body">
+<p>Each time you run the <code>orion</code> command a headless browser dedicated for the container is launched on podman. This way you can have multiple browsers for multiple sessions of the agent. If you don't need a browser for your specific session, you can just use the <code>--no-browser</code> flag.</p>
+</div>
+</div>
+<div class="chat"><img alt="Alicja" class="chat__avatar" src="https://zmudzinski.me/images/family/people/alicja.jpeg" /><div class="chat__body">
+<p>Neat!</p>
+</div>
+</div>
+<p>Example of a button click to work with the page:</p>
+<div class="codehilite"><pre><span></span><code><span class="kd">const</span><span class="w"> </span><span class="nx">browserClick</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">defineTool</span><span class="p">({</span>
+<span class="w">    </span><span class="nx">name</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;browser_click&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">label</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Browser Click&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">description</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Click an element (by ref from browser_snapshot, or CSS selector)...&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">promptSnippet</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Click an element in the headless browser by snapshot ref&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">promptGuidelines</span><span class="o">:</span><span class="w"> </span><span class="kt">SAFETY_GUIDELINES</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">parameters</span><span class="o">:</span><span class="w"> </span><span class="kt">Type.Object</span><span class="p">(</span><span class="nx">targetParams</span><span class="p">),</span>
+<span class="w">    </span><span class="nx">annotations</span><span class="o">:</span><span class="w"> </span><span class="kt">interactive</span><span class="p">,</span>
+<span class="w">    </span><span class="k">async</span><span class="w"> </span><span class="nx">execute</span><span class="p">(</span><span class="nx">_id</span><span class="p">,</span><span class="w"> </span><span class="nx">params</span><span class="p">,</span><span class="w"> </span><span class="nx">signal</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kd">const</span><span class="w"> </span><span class="nx">target</span><span class="o">:</span><span class="w"> </span><span class="kt">Target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">ref</span><span class="o">:</span><span class="w"> </span><span class="kt">params.ref</span><span class="p">,</span><span class="w"> </span><span class="nx">selector</span><span class="o">:</span><span class="w"> </span><span class="kt">params.selector</span><span class="w"> </span><span class="p">};</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="nx">withPage</span><span class="p">((</span><span class="nx">p</span><span class="p">)</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="nx">p</span><span class="p">.</span><span class="nx">click</span><span class="p">(</span><span class="nx">target</span><span class="p">),</span><span class="w"> </span><span class="nx">signal</span><span class="p">);</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="p">});</span>
+</code></pre></div>
+
+<p>So&hellip; is this enough?</p>
+<h2>The prompt is the key</h2>
+<p>I built the tools, re-run the same query&hellip; and the results weren't that great?</p>
+<p>Better. Still not great.</p>
+<p>Let's look at the initial prompt:</p>
+<div class="chat"><img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /><div class="chat__body">
+<p>Find me the cheapest (per kg) price for <em>"Granata Pet Delicatessen Pheasant-Rabbit"</em> for a cat. Provide me with a summary of your findings with links.</p>
+</div>
+</div>
+<p>There is so many unknowns here. <code>claude</code> got it right&hellip; but let's remember that it is one of the top-notch models out there right now, also running on cloud resources. For comparison, we had my <code>gemma-4-26B-A4B-it-oQ8e-mtp</code> model running on my personal MacBook.</p>
+<p>I refined my prompt. Now with the new tools, it should get a better result:</p>
+<div class="chat"><img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /><div class="chat__body">
+<p>Find me the cheapest (per kg) price for <em>"Granata Pet Delicatessen Pheasant-Rabbit"</em> for a cat. Provide me with a summary of your findings with links.</p>
+<p>PROCEDURE:</p>
+<ol>
+<li>Perform web search and don't look only into biggest platforms. Browse through small and medium pet shops.</li>
+<li>For each shop, investigate the page contents and check all possible variants (mix and dedicated).</li>
+<li>Before you show the report, list all visited shops.</li>
+<li>Include shipping in the final price per kg.</li>
+</ol>
+<p>RULE: Don't be lazy. If a shop offers single cans, include them as well when calculating the price.</p>
+</div>
+</div>
+<p>And now, finally, after a whole evening refining my <code>pi</code> configuration&hellip; the result is finally right! And it even presented me with a very nice-looking report.</p>
+<p><img alt="Final report shown by Pi" src="https://zmudzinski.me/posts/why-searching-for-cat-food-is-a-technical-challenge/report.png" /></p>
+<div class="chat"><img alt="Anna" class="chat__avatar" src="https://zmudzinski.me/images/family/people/anna.jpeg" /><div class="chat__body">
+<p>So this was useful after all! Thank you.</p>
+</div>
+</div>
+<section class="citations">
+<h2>References</h2>
+<ol class="citations__list">
+<li class="citations__item" id="citation-1"><span class="citations__marker">[1]</span> orion &mdash; <a class="citations__url" href="https://github.com/lukzmu/orion">https://github.com/lukzmu/orion</a></li>
+<li class="citations__item" id="citation-2"><span class="citations__marker">[2]</span> searxng &mdash; <a class="citations__url" href="https://github.com/searxng/searxng">https://github.com/searxng/searxng</a></li>
+<li class="citations__item" id="citation-3"><span class="citations__marker">[3]</span> web related extensions &mdash; <a class="citations__url" href="https://github.com/lukzmu/orion/tree/main/agent/extensions">https://github.com/lukzmu/orion/tree/main/agent/extensions</a></li>
+</ol>
+</section>
+</article>
+<footer class="mt-20 mb-20 text-sm text-neutral-600 dark:text-neutral-500">
+    <p>Site built with <a class="underline" href="https://getpelican.com/">Pelican</a> and hosted on <a class="underline" href="https://github.com/lukzmu/personal-website">GitHub</a>.</p>
+    <p>&copy; 2026 zmudzinski.me - from Poland with code.</p>
+</footer>            </div>
+        </main>
+    </body>
+</html>

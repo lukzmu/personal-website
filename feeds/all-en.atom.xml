@@ -1,5 +1,130 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>zmudzinski.me</title><link href="https://zmudzinski.me/" rel="alternate"/><link href="https://zmudzinski.me/feeds/all-en.atom.xml" rel="self"/><id>https://zmudzinski.me/</id><updated>2026-11-09T10:00:00+01:00</updated><entry><title>Keeping your pi agent in a box.</title><link href="https://zmudzinski.me/posts/keeping-your-pi-agent-in-a-box/" rel="alternate"/><published>2026-11-09T10:00:00+01:00</published><updated>2026-11-09T10:00:00+01:00</updated><author><name>Lukasz Zmudzinski</name></author><id>tag:zmudzinski.me,2026-11-09:/posts/keeping-your-pi-agent-in-a-box/</id><summary type="html">&lt;p&gt;For some time now, I've been looking into running my agents locally to preserve the last bits of my privacy in this tech-driven world. Every request I send to &lt;code&gt;claude&lt;/code&gt; makes me feel like I'm selling my soul to Big Tech companies, and that's not a good thing. So, like …&lt;/p&gt;</summary><content type="html">&lt;p&gt;For some time now, I've been looking into running my agents locally to preserve the last bits of my privacy in this tech-driven world. Every request I send to &lt;code&gt;claude&lt;/code&gt; makes me feel like I'm selling my soul to Big Tech companies, and that's not a good thing. So, like in other things, I started exploring open-source projects that would allow me to achieve this goal.&lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>zmudzinski.me</title><link href="https://zmudzinski.me/" rel="alternate"/><link href="https://zmudzinski.me/feeds/all-en.atom.xml" rel="self"/><id>https://zmudzinski.me/</id><updated>2026-11-13T10:00:00+01:00</updated><entry><title>Why searching for cat food is a technical challenge?</title><link href="https://zmudzinski.me/posts/why-searching-for-cat-food-is-a-technical-challenge/" rel="alternate"/><published>2026-11-13T10:00:00+01:00</published><updated>2026-11-13T10:00:00+01:00</updated><author><name>Lukasz Zmudzinski</name></author><id>tag:zmudzinski.me,2026-11-13:/posts/why-searching-for-cat-food-is-a-technical-challenge/</id><summary type="html">&lt;p&gt;It doesn't happen often that someone in your household actually asks you to use some fancy tool you built in your nerdy hut to help them. I've been working on my &lt;code&gt;pi&lt;/code&gt; agent configuration for a while now, but mostly for things that I find useful - searching for nerdy quotes …&lt;/p&gt;</summary><content type="html">&lt;p&gt;It doesn't happen often that someone in your household actually asks you to use some fancy tool you built in your nerdy hut to help them. I've been working on my &lt;code&gt;pi&lt;/code&gt; agent configuration for a while now, but mostly for things that I find useful - searching for nerdy quotes and tech questions. This time was different.&lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Anna" class="chat__avatar" src="https://zmudzinski.me/images/family/people/anna.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;Can you use your fancy AI to check cat food prices for me?&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;That, my dear Reader, opened the Pandora's Box.&lt;/p&gt;
+&lt;h2&gt;What did not work?&lt;/h2&gt;
+&lt;p&gt;I asked the same question to &lt;code&gt;claude&lt;/code&gt; and orion&lt;sup class="citation"&gt;&lt;a href="#citation-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt; (my &lt;code&gt;pi&lt;/code&gt; implementation).&lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;Find me the cheapest (per kg) price for &lt;em&gt;"Granata Pet Delicatessen Pheasant-Rabbit"&lt;/em&gt; for a cat. Provide me with a summary of your findings with links.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;The answers&amp;hellip; weren't perfect. Shortened to the place and price:&lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Anonymous" class="chat__avatar" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2050%2050%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2250%22%20height%3D%2250%22%20fill%3D%22%23e5e5e5%22/%3E%3Cg%20fill%3D%22hsl%2881%2055%25%2045%25%29%22%3E%3Crect%20x%3D%2210%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3C/g%3E%3C/svg%3E" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;&lt;strong&gt;Orion&lt;/strong&gt;: BigCATs is 29,98 zł/kg.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="chat"&gt;&lt;img alt="Anonymous" class="chat__avatar" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2050%2050%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2250%22%20height%3D%2250%22%20fill%3D%22%23e5e5e5%22/%3E%3Cg%20fill%3D%22hsl%28250%2055%25%2045%25%29%22%3E%3Crect%20x%3D%2220%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2210%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2230%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%220%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2230%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3Crect%20x%3D%2220%22%20y%3D%2240%22%20width%3D%2210%22%20height%3D%2210%22/%3E%3C/g%3E%3C/svg%3E" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;&lt;strong&gt;Claude&lt;/strong&gt;: Groomershop is 21,86 zł/kg.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;&lt;code&gt;claude&lt;/code&gt; was right. This was the lowest price I was able to find manually. So what did go wrong with my implementation? I don't want to pay that much!&lt;/p&gt;
+&lt;h2&gt;Why a simple search doesn't work?&lt;/h2&gt;
+&lt;p&gt;I already had a &lt;code&gt;web_search&lt;/code&gt; tool that I configured to work with searxng&lt;sup class="citation"&gt;&lt;a href="#citation-2"&gt;[2]&lt;/a&gt;&lt;/sup&gt; (great tool, horrible name that I always forget). It's a meta-search engine hosted in a &lt;code&gt;podman&lt;/code&gt; container that I use for agentic and personal search. It allowed me to bypass rate limiting and providers blocking agentic access.&lt;/p&gt;
+&lt;div class="codehilite"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt; web_search
+   query: Granata Pet Delicatessen Bażant-Królik dla kota cena puszka
+ Web search results for &amp;quot;Granata Pet Delicatessen Bażant-Królik dla kota cena puszka&amp;quot;:
+
+ 1. GranataPet DeliCatessen Pheasant &amp;amp; Coney - bezzbożowa mokra ...
+    https://groomershop.pl ...
+
+ 2. GranataPet - Karmy mokre DeliCatessen | Kocie Figle
+    https://kociefigle.pl ...
+
+ 3. Zestaw GranataPet DeliCatessen, 12 x 400 g w sklepie bitiba.pl
+    https://www.bitiba.pl ...
+
+ 4. GranataPet DeliCatessen, 6 x 200 g Zamów teraz - zooplus
+    https://www.zooplus.pl ...
+
+ 5. GranataPet mokra karma dla kotów - Sklep Kocimiętka
+    https://www.kocimietka.pl ...
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;p&gt;Strange? As you can see - &lt;em&gt;"Groomershop"&lt;/em&gt; is in the responses gathered by &lt;code&gt;web_search&lt;/code&gt;. Then why didn't we get the better price?&lt;/p&gt;
+&lt;p&gt;After I investigated the prompt details in both &lt;code&gt;pi&lt;/code&gt; and &lt;code&gt;claude&lt;/code&gt; it became obvious. A simple search is just that - it goes to that website checks the prices and presents (happily) the results, very proud of oneself. What &lt;code&gt;claude&lt;/code&gt; did is quite different:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Gathered the links from search (multiple different queries) - &lt;em&gt;I only had one&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;Went into the websites - &lt;em&gt;same for my configuration&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;Clicked through the variants present on  the pages - &lt;em&gt;HA! This is it!&lt;/em&gt;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The agent powered by &lt;code&gt;claude&lt;/code&gt; got more results, because it was given tools, that could check multiple variants, from the same link.&lt;/p&gt;
+&lt;p&gt;Ok, let's try that!&lt;/p&gt;
+&lt;h2&gt;This is the internet, browse it!&lt;/h2&gt;
+&lt;p&gt;To make it happen I rebuilt my web related extensions&lt;sup class="citation"&gt;&lt;a href="#citation-3"&gt;[3]&lt;/a&gt;&lt;/sup&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;browser&lt;/code&gt; - drives a headless chromium over CDP,&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;web_fetch&lt;/code&gt; - uses &lt;code&gt;curl&lt;/code&gt; to download a page,&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;web_search&lt;/code&gt; - queries SearXNG to get search results (already had that).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Where the magic happens is the &lt;code&gt;browser&lt;/code&gt; extension. I provided it with multiple new tools (clicks, selections, variants). &lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Zuzanna" class="chat__avatar" src="https://zmudzinski.me/images/family/people/zuzanna.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;But how does the &lt;code&gt;pi&lt;/code&gt; agent have access to a browser?&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="chat"&gt;&lt;img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;Each time you run the &lt;code&gt;orion&lt;/code&gt; command a headless browser dedicated for the container is launched on podman. This way you can have multiple browsers for multiple sessions of the agent. If you don't need a browser for your specific session, you can just use the &lt;code&gt;--no-browser&lt;/code&gt; flag.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="chat"&gt;&lt;img alt="Alicja" class="chat__avatar" src="https://zmudzinski.me/images/family/people/alicja.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;Neat!&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Example of a button click to work with the page:&lt;/p&gt;
+&lt;div class="codehilite"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;browserClick&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;defineTool&lt;/span&gt;&lt;span class="p"&gt;({&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;name&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;browser_click&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;label&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Browser Click&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;description&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Click an element (by ref from browser_snapshot, or CSS selector)...&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;promptSnippet&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="s2"&gt;&amp;quot;Click an element in the headless browser by snapshot ref&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;promptGuidelines&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;SAFETY_GUIDELINES&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;parameters&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;Type.Object&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;targetParams&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="nx"&gt;annotations&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;interactive&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="k"&gt;async&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;execute&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;_id&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;params&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;signal&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="kd"&gt;const&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;target&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;Target&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;{&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;ref&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;params.ref&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;selector&lt;/span&gt;&lt;span class="o"&gt;:&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="kt"&gt;params.selector&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;};&lt;/span&gt;
+&lt;span class="w"&gt;        &lt;/span&gt;&lt;span class="k"&gt;return&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;withPage&lt;/span&gt;&lt;span class="p"&gt;((&lt;/span&gt;&lt;span class="nx"&gt;p&lt;/span&gt;&lt;span class="p"&gt;)&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="p"&gt;=&amp;gt;&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;p&lt;/span&gt;&lt;span class="p"&gt;.&lt;/span&gt;&lt;span class="nx"&gt;click&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="nx"&gt;target&lt;/span&gt;&lt;span class="p"&gt;),&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="nx"&gt;signal&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
+&lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="p"&gt;},&lt;/span&gt;
+&lt;span class="p"&gt;});&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;p&gt;So&amp;hellip; is this enough?&lt;/p&gt;
+&lt;h2&gt;The prompt is the key&lt;/h2&gt;
+&lt;p&gt;I built the tools, re-run the same query&amp;hellip; and the results weren't that great?&lt;/p&gt;
+&lt;p&gt;Better. Still not great.&lt;/p&gt;
+&lt;p&gt;Let's look at the initial prompt:&lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;Find me the cheapest (per kg) price for &lt;em&gt;"Granata Pet Delicatessen Pheasant-Rabbit"&lt;/em&gt; for a cat. Provide me with a summary of your findings with links.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;There is so many unknowns here. &lt;code&gt;claude&lt;/code&gt; got it right&amp;hellip; but let's remember that it is one of the top-notch models out there right now, also running on cloud resources. For comparison, we had my &lt;code&gt;gemma-4-26B-A4B-it-oQ8e-mtp&lt;/code&gt; model running on my personal MacBook.&lt;/p&gt;
+&lt;p&gt;I refined my prompt. Now with the new tools, it should get a better result:&lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Łukasz" class="chat__avatar" src="https://zmudzinski.me/images/family/people/lukasz.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;Find me the cheapest (per kg) price for &lt;em&gt;"Granata Pet Delicatessen Pheasant-Rabbit"&lt;/em&gt; for a cat. Provide me with a summary of your findings with links.&lt;/p&gt;
+&lt;p&gt;PROCEDURE:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Perform web search and don't look only into biggest platforms. Browse through small and medium pet shops.&lt;/li&gt;
+&lt;li&gt;For each shop, investigate the page contents and check all possible variants (mix and dedicated).&lt;/li&gt;
+&lt;li&gt;Before you show the report, list all visited shops.&lt;/li&gt;
+&lt;li&gt;Include shipping in the final price per kg.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;RULE: Don't be lazy. If a shop offers single cans, include them as well when calculating the price.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;And now, finally, after a whole evening refining my &lt;code&gt;pi&lt;/code&gt; configuration&amp;hellip; the result is finally right! And it even presented me with a very nice-looking report.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Final report shown by Pi" src="https://zmudzinski.me/posts/why-searching-for-cat-food-is-a-technical-challenge/report.png" /&gt;&lt;/p&gt;
+&lt;div class="chat"&gt;&lt;img alt="Anna" class="chat__avatar" src="https://zmudzinski.me/images/family/people/anna.jpeg" /&gt;&lt;div class="chat__body"&gt;
+&lt;p&gt;So this was useful after all! Thank you.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;section class="citations"&gt;
+&lt;h2&gt;References&lt;/h2&gt;
+&lt;ol class="citations__list"&gt;
+&lt;li class="citations__item" id="citation-1"&gt;&lt;span class="citations__marker"&gt;[1]&lt;/span&gt; orion &amp;mdash; &lt;a class="citations__url" href="https://github.com/lukzmu/orion"&gt;https://github.com/lukzmu/orion&lt;/a&gt;&lt;/li&gt;
+&lt;li class="citations__item" id="citation-2"&gt;&lt;span class="citations__marker"&gt;[2]&lt;/span&gt; searxng &amp;mdash; &lt;a class="citations__url" href="https://github.com/searxng/searxng"&gt;https://github.com/searxng/searxng&lt;/a&gt;&lt;/li&gt;
+&lt;li class="citations__item" id="citation-3"&gt;&lt;span class="citations__marker"&gt;[3]&lt;/span&gt; web related extensions &amp;mdash; &lt;a class="citations__url" href="https://github.com/lukzmu/orion/tree/main/agent/extensions"&gt;https://github.com/lukzmu/orion/tree/main/agent/extensions&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/section&gt;</content><category term="articles"/></entry><entry><title>Keeping your pi agent in a box.</title><link href="https://zmudzinski.me/posts/keeping-your-pi-agent-in-a-box/" rel="alternate"/><published>2026-11-09T10:00:00+01:00</published><updated>2026-11-09T10:00:00+01:00</updated><author><name>Lukasz Zmudzinski</name></author><id>tag:zmudzinski.me,2026-11-09:/posts/keeping-your-pi-agent-in-a-box/</id><summary type="html">&lt;p&gt;For some time now, I've been looking into running my agents locally to preserve the last bits of my privacy in this tech-driven world. Every request I send to &lt;code&gt;claude&lt;/code&gt; makes me feel like I'm selling my soul to Big Tech companies, and that's not a good thing. So, like …&lt;/p&gt;</summary><content type="html">&lt;p&gt;For some time now, I've been looking into running my agents locally to preserve the last bits of my privacy in this tech-driven world. Every request I send to &lt;code&gt;claude&lt;/code&gt; makes me feel like I'm selling my soul to Big Tech companies, and that's not a good thing. So, like in other things, I started exploring open-source projects that would allow me to achieve this goal.&lt;/p&gt;
 &lt;p&gt;You can check orion&lt;sup class="citation"&gt;&lt;a href="#citation-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt; for the code and configurations I use for my pi agents.&lt;/p&gt;
 &lt;h2&gt;The Problem&lt;/h2&gt;
 &lt;p&gt;I decided to go with the pi coding agent&lt;sup class="citation"&gt;&lt;a href="#citation-2"&gt;[2]&lt;/a&gt;&lt;/sup&gt;. What I love about it is that it gives you full control over the configuration - it provides a base without forcing unnecessary dependencies on you. This flexibility fits my worldview perfectly&amp;hellip;&lt;/p&gt;
